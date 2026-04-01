@@ -1,0 +1,59 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #e6f0ff; /* fundo azul claro */
+}
+
+/* TOPO */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #004aad; /* azul forte */
+    color: white;
+}
+
+/* MENU */
+nav {
+    text-align: center;
+    padding: 15px;
+    background-color: #0066cc; /* azul médio */
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #cce0ff;
+}
+
+/* SEÇÕES */
+section {
+    padding: 20px;
+}
+
+/* IMAGEM (banner) */
+img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* TITULOS */
+h2 {
+    color: #004aad;
+}
+
+/* LISTA */
+ul {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
